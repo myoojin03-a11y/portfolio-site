@@ -51,5 +51,4 @@ HTML, CSS, JavaScript 기반으로 제작되었으며 GitHub Pages를 통해 배
 
 ---
 
-### 📞 Contact
-- Email: myoojin03@gmail.com
+
