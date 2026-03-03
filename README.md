@@ -4,8 +4,8 @@ HTML, CSS, JavaScript 기반으로 제작되었으며 GitHub Pages를 통해 배
 ---
 
 ### 🔗 링크  
-배포 👉 https://myoojin03-a11y.github.io/portfolio-site/
-디자인 👉 [https://myoojin03-a11y.github.io/portfolio-site/](https://www.figma.com/design/ToeWCEfRh247nGuOgAWGF1/%EA%B0%9C%EC%9D%B8-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=tSjtfm6EPwIGjtJp-1)
+- 배포 👉 https://myoojin03-a11y.github.io/portfolio-site/
+- 디자인 👉 [https://myoojin03-a11y.github.io/portfolio-site/](https://www.figma.com/design/ToeWCEfRh247nGuOgAWGF1/%EA%B0%9C%EC%9D%B8-%ED%8F%AC%ED%8A%B8%ED%8F%B4%EB%A6%AC%EC%98%A4-%EC%9B%B9%EC%82%AC%EC%9D%B4%ED%8A%B8-%EB%94%94%EC%9E%90%EC%9D%B8?node-id=0-1&t=tSjtfm6EPwIGjtJp-1)
 ---
 
 ### 🛠 사용 기술
