@@ -1,10 +1,10 @@
 이 웹사이트는 저의 자기소개, 프로젝트, 기술 스택을 담은 **개인 포트폴리오 웹사이트**입니다.  
-HTML, CSS, JavaScript 기반으로 제작되었으며 GitHub Pages를 통해 배포되었습니다.
+HTML, CSS, JavaScript 기반으로 제작되었습니다.
 
 ---
 
 ### 🔗 링크  
-- 배포 👉 [클릭](https://myoojin03-a11y.github.io/portfolio-site/)
+- 배포 👉 [클릭](https://khj5442.dothome.co.kr/)
 - 디자인 👉 [클릭](https://www.figma.com/design/ToeWCEfRh247nGuOgAWGF1/개인-포트폴리오-웹사이트-디자인?node-id=0-1&t=tSjtfm6EPwIGjtJp-1)
 ---
 
