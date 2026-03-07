@@ -18,7 +18,16 @@
 
 ### 🎨 컨셉 구상
 
-<img width="1499" height="844" alt="아이콘" src="https://github.com/user-attachments/assets/d06a3131-aa3d-49e0-80b0-2542edd5121a" />
+<table width="100%" align="center">
+  <tr>
+    <th align="center">컨셉</th>
+  </tr>
+  <tr>
+    <td align="center">
+<img width="1499" alt="아이콘" src="https://github.com/user-attachments/assets/d06a3131-aa3d-49e0-80b0-2542edd5121a"/>
+    </td>
+  </tr>
+</table>
 
 - 평소 토끼와 딸기를 좋아하여 개인 포트폴리오 웹사이트를 제가 좋아하는 감성으로 표현하고 싶었습니다.  
 - 피그마(Figma)를 활용해 토끼와 딸기 일러스트를 직접 디자인하여 사이트 전반의 컨셉 요소로 사용했습니다.  
@@ -26,22 +35,40 @@
 
 <br><br>
 
-<img width="254" height="284" alt="컬러" src="https://github.com/user-attachments/assets/14335b51-b902-4f37-891b-d9945bc1527a" />
+<table width="100%" align="center">
+  <tr>
+    <th align="center">컬러</th>
+  </tr>
+  <tr>
+    <td align="center">
+<img width="254" alt="컬러" src="https://github.com/user-attachments/assets/14335b51-b902-4f37-891b-d9945bc1527a"/>
+    </td>
+  </tr>
+</table>
 
 - 토끼와 딸기 모티브를 활용한 컨셉 특성상 화면이 복잡해 보일 수 있어  
   안정적인 화면 구성을 위해 블랙과 화이트를 제외한 컬러를 최대 6가지로 제한하여 사용했습니다.
 
 <br><br>
-  
-<img width="351" height="179" alt="로고" src="https://github.com/user-attachments/assets/022b847d-1112-4b84-9c23-f6cc451a42c6" />
 
-- 제 이름은 김효진이지만 발음하면 ‘기묘진’처럼 들리는 점에서 착안하여  가운데 음절인 **myo(묘)** 를 활용해 로고를 제작했습니다.
+<table width="100%" align="center">
+  <tr>
+    <th align="center">로고</th>
+  </tr>
+  <tr>
+    <td align="center">
+<img width="351" alt="로고" src="https://github.com/user-attachments/assets/022b847d-1112-4b84-9c23-f6cc451a42c6"/>
+    </td>
+  </tr>
+</table>
+
+- 제 이름은 김효진이지만 발음하면 ‘기묘진’처럼 들리는 점에서 착안하여 가운데 음절인 **myo(묘)** 를 활용해 로고를 제작했습니다.  
 - ‘묘’는 토끼를 의미하는 한자이기도 하여, 평소 토끼를 좋아하고 토끼띠인 저의 특징과도 연결되는 요소라고 생각했습니다.  
-또한 발음을 기준으로 부르면 ‘묘진’처럼 들리는 점에서 개인적인 의미를 담아 디자인하게 되었습니다.
 - 로고의 Y는 제가 직접 디자인한 토끼의 귀 모양을 모티브로 표현하여 전체 컨셉과 연결되도록 제작했습니다.
 
 
 ---
+
 
 #### 🖼 스크린샷
 
