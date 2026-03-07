@@ -26,6 +26,28 @@
 
 ---
 
+#### 🖼 스크린샷
+
+<table width="100%" style="border-collapse: collapse;">
+  <thead>
+    <tr>
+      <th align="center" width="50%" style="padding: 8px 0;">Desktop</th>
+      <th align="center" width="50%" style="padding: 8px 0;">Mobile</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td valign="top" style="vertical-align: top; padding: 0;">
+        <img alt="Desktop" src="https://github.com/user-attachments/assets/e7a91807-99b8-41ed-8264-22f345d76d34" style="width: 100%; display: block;" />
+      </td>
+      <td align="center" valign="top" style="vertical-align: top; padding: 0;">
+        <img alt="Mobile" src="https://github.com/user-attachments/assets/b0933268-1ac5-4897-9e27-6a218e199b8a" style="width: 50%;" />
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
 
 ### 🔗 링크  
 - 배포 👉 [클릭](https://khj5442.dothome.co.kr/)
