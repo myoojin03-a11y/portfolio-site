@@ -8,6 +8,14 @@
 ---
 
 
+### 🔗 링크  
+- 배포 👉 [클릭](https://khj5442.dothome.co.kr/)
+- 디자인 👉 [클릭](https://www.figma.com/design/ToeWCEfRh247nGuOgAWGF1/개인-포트폴리오-웹사이트-디자인?node-id=0-1&t=tSjtfm6EPwIGjtJp-1)
+
+
+---
+
+
 ### 🎨 컨셉 구상
 
 <img width="1499" height="844" alt="아이콘" src="https://github.com/user-attachments/assets/d06a3131-aa3d-49e0-80b0-2542edd5121a" />
@@ -46,12 +54,6 @@
     </tr>
   </tbody>
 </table>
-
----
-
-### 🔗 링크  
-- 배포 👉 [클릭](https://khj5442.dothome.co.kr/)
-- 디자인 👉 [클릭](https://www.figma.com/design/ToeWCEfRh247nGuOgAWGF1/개인-포트폴리오-웹사이트-디자인?node-id=0-1&t=tSjtfm6EPwIGjtJp-1)
 
 
 ---
