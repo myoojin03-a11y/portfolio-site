@@ -33,22 +33,9 @@
 - 피그마(Figma)를 활용해 토끼와 딸기 일러스트를 직접 디자인하여 사이트 전반의 컨셉 요소로 사용했습니다.  
 - 모바일 환경에서도 컨셉이 유지되도록 햄버거 버튼 아이콘 역시 딸기 모티브를 반영하여 직접 제작했습니다.
 
-<br><br>
-
-<table width="100%" align="center">
-  <tr>
-    <th align="center">컬러</th>
-  </tr>
-  <tr>
-    <td align="center">
-<img width="254" alt="컬러" src="https://github.com/user-attachments/assets/14335b51-b902-4f37-891b-d9945bc1527a"/>
-    </td>
-  </tr>
-</table>
-
-- 토끼와 딸기 모티브를 활용한 컨셉 특성상 화면이 복잡해 보일 수 있어 안정적인 화면 구성을 위해 블랙과 화이트를 제외한 컬러를 최대 6가지로 제한하여 사용했습니다.
 
 <br><br>
+
 
 <table width="100%" align="center">
   <tr>
